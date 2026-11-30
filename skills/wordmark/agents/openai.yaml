@@ -1,0 +1,3 @@
+interface:
+  display_name: "Wordmark"
+  short_description: "Make a single readable wordmark from an English word"
